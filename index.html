@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cafe Menu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>☕ My Cafe</h1>
+<p>Check out our delicious menu!</p>
+
+<div class="container">
+
+<h2>Coffee</h2>
+<ul id="coffee-menu">
+  <li>Espresso - ₹100</li>
+  <li>Cappuccino - ₹150</li>
+  <li>Latte - ₹150</li>
+</ul>
+
+<h2>Snacks</h2>
+<ul id="snack-menu">
+  <li>Chocolate Cake - ₹200</li>
+  <li>Blueberry Muffin - ₹120</li>
+  <li>Sandwich - ₹150</li>
+</ul>
+
+<h2>Special Orders</h2>
+<label>Enter item to add:</label>
+<input type="text" id="new-item" placeholder="Item Name - Price">
+<button onclick="addMenuItem()">Add Item</button>
+
+<ul id="special-menu"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
