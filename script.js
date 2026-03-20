@@ -1,15 +1,20 @@
-function addMenuItem(){
-  let item = document.getElementById("new-item").value;
-  
-  if(item.trim() === ""){
-    alert("Please enter a valid item!");
-    return;
-  }
-  
-  let li = document.createElement("li");
-  li.textContent = item;
-  
-  document.getElementById("special-menu").appendChild(li);
-  
-  document.getElementById("new-item").value = "";
+
+function placeOrder() {
+  const orderData = {
+    item: "Coffee",
+    quantity: 1
+  };
+
+  fetch('http://localhost:3000/order', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify(orderData)
+  })
+  .then(res => res.text())
+  .then(data => {
+    alert(data); // shows response
+  })
+  .catch(err => console.log(err));
 }
